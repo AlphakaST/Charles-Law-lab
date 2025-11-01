@@ -1,0 +1,5 @@
+{
+  "name": "Charles's Law Virtual Lab",
+  "description": "An interactive simulation for middle school students to understand Charles's Law. Users can change the temperature of a gas at constant pressure and observe the change in volume, recording the data in a table to help them draw graphs.",
+  "requestFramePermissions": []
+}
